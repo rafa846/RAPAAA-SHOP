@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belanja</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+<body>
+    <div class="navbar">
+        <h2>RAPAAA SHOP</h2>
+        <div class="page">
+            <div class="logo" id="keranjang">
+                <i class="ph ph-shopping-cart"></i>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </div>
+    <div class="menu">
+        <div class="options">
+            <a href="#" class="a-burger">
+                <div class="option">
+                    <i class="ph ph-house"></i>
+                    <label for="">Home</label>
+                </div>
+            </a>
+
+            <a href="about.html" class="a-burger">
+                <div class="option">
+                    <i class="ph ph-user"></i>
+                    <label for="">About</label>
+                </div>
+            </a>
+            <a href="contact.html" class="a-burger">
+                <div class="option">
+                    <i class="ph ph-phone"></i>
+                    <label for="">Contact</label>
+                </div>
+            </a>
+
+        </div>
+    </div>
+    <div class="conkeranjang">
+        <div class="keranjang-page">
+            <div class="con-load">
+                 <div id="loading"></div>
+            </div>
+           
+            <div class="back">
+                <i class="ph ph-x" id="back"></i>
+            </div>
+            <h3>Belanjaan</h3>
+            <p id="belanjaan"></p><br>
+            <button id="lanjut">Lanjut</button>
+            <button id="bayar">Bayar</button>
+        </div>
+    </div>
+    <div class="con-saldo">
+        <div class="saldo">
+            <div class="tambah">
+                <i class="ph ph-plus" id="tambah"></i>
+            </div>
+            <div class="con-angka">
+                <h3 id="angka"></h3>
+            </div>
+        </div>
+    </div>
+    <!-- MENUUUUU -->
+    <div class="con-jual"> 
+        <div class="jual">
+            <img src="nasgor.jpeg" alt="">
+            <p id="name">Nasi Goreng</p>
+            <p id="harga">20.000</p>
+            <button id="btn" onclick="catet('Nasi goreng',' 20000')">Beli</button>
+        </div>
+        <div class="jual">
+            <img src="sate.jpeg" alt="">
+            <p id="name">Sate</p>
+            <p id="harga">15.000</p>
+            <button id="btn" onclick="catet('Sate','15000')">Beli</button>
+        </div>
+        <div class="jual">
+            <img src="dimsum.jpeg" alt="">
+            <p id="name">dimsum</p>
+            <p id="harga">10.000</p>
+            <button id="btn" onclick="catet('dimsum','10000')">Beli</button>
+        </div>
+         <div class="jual">
+            <img src="mieayam.jpeg" alt="">
+            <p id="name">Mie Ayam</p>
+            <p id="harga">13.000</p>
+            <button id="btn" onclick="catet('Mie Ayam',' 13000')">Beli</button>
+        </div>
+        <div class="jual">
+            <img src="siomay.jpeg" alt="">
+            <p id="name">Siomay</p>
+            <p id="harga">10.000</p>
+            <button id="btn" onclick="catet('Siomay','10000')">Beli</button>
+        </div>
+        <div class="jual">
+            <img src="nasduk.jpg" alt="">
+            <p id="name">Nasi Uduk</p>
+            <p id="harga">15.000</p>
+            <button id="btn" onclick="catet('Nasi Uduk','15000')">Beli</button>
+        </div>
+         <div class="jual">
+            <img src="nasipadang.jpeg" alt="">
+            <p id="name">Nasi Padang</p>
+            <p id="harga">20.000</p>
+            <button id="btn" onclick="catet('Nasi Padang',' 20000')">Beli</button>
+        </div>
+        <div class="jual">
+            <img src="lelebakar.jpeg" alt="">
+            <p id="name">Lele Bakar</p>
+            <p id="harga">15.000</p>
+            <button id="btn" onclick="catet('Lele Bakar','13000')">Beli</button>
+        </div>
+        <div class="jual">
+            <img src="ayamgoyeng.jpg" alt="">
+            <p id="name">Ayam Goreng</p>
+            <p id="harga">10.000</p>
+            <button id="btn" onclick="catet('Ayam Goreng','12000')">Beli</button>
+        </div>
+         <div class="jual">
+            <img src="ketoprak.jpeg" alt="">
+            <p id="name">Ketoprak</p>
+            <p id="harga">15.000</p>
+            <button id="btn" onclick="catet('Ketoprak',' 15000')">Beli</button>
+        </div>
+    </div>
+    <!-- footer -->
+    <footer>
+        <h2>Dibuat Oleh : <mark>MUHAMMAD RAFA FIRDAUS</mark></h2>
+    </footer>
+    <script src="main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-family: sans-serif;
+            box-shadow: 0px 0px 1px 1px rgb(0, 179, 255);
+        }
+
+        .navbar h2 {
+            margin-left: 20px;
+        }
+
+        .page {
+            display: flex;
+            align-items: center;
+            width: 200px;
+            justify-content: space-between;
+        }
+
+        .hamburger {
+            display: flex;
+            flex-direction: column;
+            cursor: pointer;
+            margin-right: 5px;
+        }
+
+        .hamburger span {
+            background-color: black;
+            width: 30px;
+            height: 4px;
+            margin: 3px;
+        }
+
+        .logo {
+            padding: 10px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 10px;
+            background-color: white;
+            cursor: pointer;
+        }
+
+        .logo:hover {
+            background-color: black;
+            color: white;
+        }
+
+        #keranjang {
+            margin-left: 100px;
+            border: 1px solid black;
+
+        }
+
+        .options {
+            display: flex;
+            flex-direction: column;
+            background-color: white;
+            border: 2px solid rgb(0, 179, 255);
+            height: 250px;
+            font-size: 15px;
+            justify-content: space-around;
+            padding: 15px;
+            width: 200px;
+            border-radius: 20px;
+            margin: 10px;
+            margin-right: 20px;
+
+        }
+
+        .option label {
+            margin-left: 10px;
+        }
+
+        .option {
+            padding: 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            position: relative;
+            font-family: sans-serif;
+        }
+
+        .option:hover {
+            background-color: silver;
+        }
+
+        .menu {
+            position: absolute;
+            right: 0;
+            z-index: 9999;
+            visibility: hidden;
+            opacity: 0;
+            transition: transform 0.2s ease, opacity 0.5s ease, visibility 0.5s ease;
+            transform: translateY(-10px);
+            pointer-events: none;
+        }
+
+        .menu.active {
+            opacity: 1;
+            transform: translateY(0px);
+            position: absolute;
+            pointer-events: auto;
+            visibility: visible;
+        }
+
+        .oi {
+            background-color: blue;
+            height: 100vh;
+        }
+
+        .a-burger {
+            color: black;
+            text-decoration: none;
+        }
+
+        .con-about img {
+            width: 350px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        .con-about {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 93vh;
+
+        }
+
+        .text {
+            width: 460px;
+        }
+
+        footer {
+            height: 100px;
+            font-family: sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 60px;
+            border-top: 3px solid rgb(0, 179, 255);
+            font-size: 10px;
+        }
+        @media (max-width:768px) {
+            .con-about {
+                display: flex;
+                flex-direction: column;
+            }
+            .text {
+                font-size: 15px;
+            }
+            .text p {
+                margin-right:20px;
+                margin-left:20px;
+
+            }
+            .text {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+            .con-about img {
+                width:300px;
+                height:300px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="navbar">
+        <h2>RAPAAA SHOP</h2>
+        <div class="page">
+            <div class="logo" id="keranjang" style="opacity: 0;">
+                <i class="ph ph-shopping-cart"></i>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </div>
+    <div class="menu">
+        <div class="options">
+            <a href="index.html" class="a-burger">
+                <div class="option">
+                    <i class="ph ph-house"></i>
+                    <label for="">Home</label>
+                </div>
+            </a>
+
+            <a href="#" class="a-burger">
+                <div class="option">
+                    <i class="ph ph-user"></i>
+                    <label for="">About</label>
+                </div>
+            </a>
+            <a href="contact.html" class="a-burger">
+                <div class="option">
+                    <i class="ph ph-phone"></i>
+                    <label for="">Contact</label>
+                </div>
+            </a>
+        </div>
+    </div>
+    <!-- content -->
+    <div class="con-about">
+        <img src="WIN_20251014_21_38_40_Pro.jpg" alt="">
+        <div class="text">
+            <h1>MUHAMMAD RAFA FIRDAUS</h1>
+            <p>Perkenalkan nama saya Muhammad Rafa Firdaus aku kelas 10 dari sekolah MAN 1 kota Tangerang Selatan.
+                Saya suka membuat proyek sederhana yang menarik dan responsif.
+                Saya memiliki minat besar di bidang teknologi dan desain web.
+                <mark><strong>FUNFACTNYA</strong></mark> Web ini dikerjakan 3 hari sebelum 19 Oktober 2025.
+
+            </p>
+        </div>
+    </div>
+    <footer>
+        <h2>Dibuat Oleh : <mark>MUHAMMAD RAFA FIRDAUS</mark></h2>
+    </footer>
+    <script>
+        const body = document.body;
+        const keranjang = document.getElementById("keranjang");
+        const burger = document.querySelector(".hamburger");
+        const conkeranjang = document.querySelector(".conkeranjang");
+        const menu = document.querySelector(".menu");
+        const back = document.getElementById("back");
+        const tambah = document.getElementById("tambah")
+        const saldopage = document.getElementById("angka")
+        burger.addEventListener("click", () => {
+            menu.classList.toggle("active")
+        })
+    </script>
+</body>
+
+</html>

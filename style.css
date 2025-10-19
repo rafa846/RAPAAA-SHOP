@@ -1,0 +1,324 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    overflow-x: hidden;
+    font-family: sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: sans-serif;
+    box-shadow: 0px 0px 1px 1px rgb(0, 179, 255);
+}
+
+.navbar h2 {
+    margin-left: 20px;
+}
+
+.page {
+    display: flex;
+    align-items: center;
+    width: 200px;
+    justify-content: space-between;
+}
+
+.hamburger {
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+.hamburger span {
+    background-color: black;
+    width: 30px;
+    height: 4px;
+    margin: 3px;
+}
+
+.logo {
+    padding: 10px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    background-color: white;
+    cursor: pointer;
+}
+
+.logo:hover {
+    background-color: black;
+    color: white;
+}
+
+#keranjang {
+    margin-left: 100px;
+    border: 1px solid black;
+
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border: 2px solid rgb(0, 179, 255);
+    height: 250px;
+    font-size: 15px;
+    justify-content: space-around;
+    padding: 15px;
+    width: 200px;
+    border-radius: 20px;
+    margin: 10px;
+    margin-right: 20px;
+
+}
+.option label {
+    margin-left: 10px;
+}
+.option {
+    padding: 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    position: relative;
+    font-family: sans-serif;
+}
+
+.option:hover {
+    background-color: silver;
+}
+
+.menu {
+    position: absolute;
+    right: 0;
+    z-index: 999999;
+    visibility: hidden;
+    opacity: 0;
+    transition: transform 0.2s ease, opacity 0.5s ease, visibility 0.5s ease;
+    transform: translateY(-10px);
+    pointer-events: none;
+}
+
+.menu.active {
+    opacity: 1;
+    transform: translateY(0px);
+    position: absolute;
+    pointer-events: auto;
+    visibility: visible;
+}
+
+.oi {
+    background-color: blue;
+    height: 100vh;
+}
+
+.a-burger {
+    color: black;
+    text-decoration: none;
+}
+
+/* keranjang */
+.conkeranjang {
+    position: absolute;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    padding-top: 35px;
+    opacity: 0;
+    backdrop-filter: blur(10px);
+    z-index: 99999;
+}
+
+.keranjang-page {
+    background-color: white;
+    width: 400px;
+    height: 500px;
+    padding: 20px;
+    border-radius: 10px;
+    border: 4px solid rgb(0, 179, 255);
+    overflow-y: scroll;
+
+}
+
+.keranjang-page p {
+    margin-top: 40px;
+    margin-left: 20px;
+    font-size: 20px;
+}
+.keranjang-page button {
+    width:100px;
+    height:30px;
+}
+#bayar {
+    opacity:0;
+    z-index: -1;
+}
+#lanjut {
+    display: none;
+    text-align: center;
+}
+
+.saldo {
+    width: 400px;
+    height: 200px;
+    border-radius: 15px;
+    border: 2px solid rgb(0, 179, 255);
+}
+
+.con-saldo {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.tambah {
+    display: flex;
+    justify-content: end;
+    margin: 10px;
+}
+
+.tambah i {
+    padding: 5px;
+    border: 2px dashed rgb(0, 179, 255);
+    border-radius: 20px;
+    z-index: 99999;
+} 
+.tambah.hilang {
+    z-index: 0;
+}
+
+.tambah i:hover {
+    background-color: rgb(234, 233, 233);
+}
+
+.con-angka {
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+
+}
+
+.con-angka h3 {
+    margin-bottom: 70px;
+    font-family: sans-serif;
+}
+
+.con-jual {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-rows: repeat(2, 310px);
+    gap: 5px;
+    margin-top: 120px;
+}
+
+.jual {
+    margin: 10px;
+    border-radius: 8px;
+    border: 3px solid rgb(0, 179, 255);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+#name {
+    margin-top: 25px;
+}
+
+.jual button {
+    width: 150px;
+    height: 40px;
+    margin-bottom: 80px;
+    border-radius: 8px;
+    border: 1px solid rgb(0, 179, 255);
+    background-color: white;
+    margin-top: 10px;
+    z-index: 99999;
+}
+
+.jual button:hover {
+    background-color: rgb(225, 225, 225);
+}
+
+.jual img {
+    width: 170px;
+    height: 170px;
+    object-fit: cover;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+footer {
+    height: 100px;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 60px;
+    border-top: 3px solid rgb(0, 179, 255);
+    font-size: 10px;
+}
+
+.back {
+    float: right;
+}
+
+.back i {
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.5s ease;
+}
+
+.back i:hover {
+    background-color: rgb(255, 0, 0);
+    color: white;
+
+}
+.con-load {
+    height:auto;
+    width:250px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    height:80vh;
+    position: absolute;
+    opacity: 0;
+    z-index:-1
+}
+#loading {
+    border-top:5px solid rgb(0, 179, 255);
+    border-bottom:5px solid white;
+    border-right:5px solid white;
+    border-left:5px solid white;
+    border-radius:50%;
+    width:100px;
+    height: 100px;
+    position: absolute;
+    animation:loading 1s ease infinite ;
+}
+
+@keyframes loading {
+    10% {transform: rotate(0deg);}
+    100% {transform: rotate(360deg);}
+}
+@media (max-width:768px) {
+   .con-jual {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-rows: repeat(5, 310px);
+    gap: 5px;
+    margin-top: 120px;
+} 
+}
